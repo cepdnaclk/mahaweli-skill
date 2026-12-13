@@ -2,7 +2,7 @@
 
 A Claude skill that turns one lecture into a short series of story episodes for flipped classes run on [Perusall](https://perusall.com).
 
-Students watch the episodes before class. Each one follows a small, recurring campus cast at a hill-country Sri Lankan university as they run into a problem, stop to let students comment their guess in Perusall, work through the concept with a local analogy, and then hit a twist that is deliberately left open. The class session picks up from there.
+Students watch the episodes before class. Each one follows a small, recurring Sri Lankan cast, picked from a library of casts, as they run into a problem, stop to let students comment their guess in Perusall, work through the concept with a local analogy, and then hit a twist that is deliberately left open. The class session picks up from there.
 
 The name comes from the Mahaweli, the river that runs past the University of Peradeniya.
 
@@ -19,11 +19,21 @@ One lecture: a slide deck, a PDF, notes, or a mix.
 - **A one-page class plan**: settling the open twists, going through the common wrong guesses, and a group activity with the same cast.
 - **Optional prompts** for outside AI video and voice tools, if you want a more realistic look later.
 
-## The cast
+## The casts
 
-Nimali (first year), Arun aiya (final year, the one who explains), Rizna (Nimali's friend, practical, spots the catch) and Dr. Perera (lecturer). Settings move between campus (canteen, hostel, lab, river walk) and everyday Sri Lankan life (three-wheeler stand, tea estate, kade, paddy field, crowded bus). The story bible in `skills/mahaweli/references/` has the full cast, settings, an analogy bank for computing and engineering topics, the palette and the tone rules.
+Every episode uses four story roles: the **Asker**, who runs into the problem; the **Explainer**, who works through it with a local analogy; the **Catch-spotter**, who sets up the twist; and the **Expert**, for the formal part. You pick a cast to fill them, and keep it for the whole course:
 
-No real university names, logos or people appear, and the stories avoid stereotypes and ragging.
+| Cast | Setting | Suits |
+| --- | --- | --- |
+| Campus crew (default) | A hill-country university by a river | Undergraduates |
+| Startup office | A small tech company in Colombo | Working adults, industry-facing courses |
+| Home town | A family and neighbours in a market town | School leavers, foundation and public courses |
+| Tea estate | Estate, factory and clinic in the hills | Process, measurement, agriculture, IoT |
+| Coastal town | A fishing harbour and boatyard | Environment, networks, forecasting |
+
+You can also build your own cast or swap characters between casts. The full cast library is in `skills/mahaweli/references/casts.md`; settings shared by all casts, the analogy bank, the palette and the tone rules are in `story-bible.md` beside it.
+
+No real university or company names, logos or people appear, and the stories avoid stereotypes and ragging.
 
 ## Install
 
