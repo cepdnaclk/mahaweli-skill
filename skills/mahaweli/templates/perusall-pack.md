@@ -7,7 +7,7 @@ Pre-class work: <n> episodes, about <n> minutes of video, plus commenting.
 1. Export each Motion film as MP4 (Export, on the film's page).
 2. Upload to the course YouTube channel as **public**. Perusall cannot import private videos. Test unlisted once; if Perusall accepts it, use unlisted from then on.
 3. In Perusall: Library > Add content > Video, paste the YouTube link. Add the episodes in order to one assignment.
-4. Captions: none needed while all dialogue is on screen. Once narration is recorded, upload your own caption file to YouTube; Perusall shows only captions uploaded by the video's owner.
+4. Captions: none needed for silent episodes, since all dialogue is on screen. For voiced episodes, upload the `.srt` file written by the voice script with each video; Perusall shows only captions uploaded by the video's owner.
 5. Paste the seed comments below at the given timestamps.
 
 ## Episode <n>: <Concept>
