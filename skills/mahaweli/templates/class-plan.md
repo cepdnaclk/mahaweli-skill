@@ -26,7 +26,7 @@ Take one or two twists in depth rather than all of them briefly.
 
 Groups of 3-4. Same cast, new setting.
 
-**Problem:** <a short scenario with Nimali, Arun aiya, Rizna or Dr. Perera that needs two or more concepts from this lecture together>
+**Problem:** <a short scenario with the course's cast that needs two or more concepts from this lecture together>
 
 **Each group produces:** <a decision, a sketch, a short calculation, or a design choice with a reason>
 

@@ -18,7 +18,7 @@ Link: <YouTube link once uploaded>
 > <Guess question, phrased to invite a short answer and a reason: "What do you think happened to …, and why?">
 
 **At <m:ss> (twist)**
-> <"What would you do?" question, tied to the characters: "If you were Rizna, how would you …? Reply to someone whose answer differs from yours.">
+> <"What would you do?" question, tied to the characters: "If you were <character>, how would you …? Reply to someone whose answer differs from yours.">
 
 (Repeat for each episode.)
 
