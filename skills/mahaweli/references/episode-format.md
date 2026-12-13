@@ -54,6 +54,17 @@ On screen: <the open question for class>
 <the same content written to be read aloud, about 400-450 words, scene by scene, for a person to record later>
 ```
 
+## Voiced episodes
+
+In voiced mode, the same layout is used, and the speech bubbles become the voice lines:
+
+- Write each bubble to be spoken: short sentences, contractions, nothing that only works on the page.
+- Keep the on-screen bubble and the spoken line the same words, so the captions match.
+- Sinhala or Tamil lines go in their own script, with an English caption beside them on screen.
+- The pause beat has no speech.
+- Speaking runs at about 2.5 words a second too, so the 400-word limit still holds.
+- From the finished script, write the cue sheet described in `voices.md`.
+
 ## Writing rules
 
 - Speech bubbles: short. Ten words is a lot. Two bubbles on screen at most.

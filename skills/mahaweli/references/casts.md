@@ -72,6 +72,35 @@ Home settings: the harbour at dawn, the fish auction, the ice plant, the boatyar
 
 ---
 
+## Default voices (voiced mode only)
+
+Azure Speech voices for each character, used when the user picks voiced episodes (see `voices.md`). Azure has no Sri Lankan English voice, so these are English (India) voices, the closest available. Within a cast, every character has a different voice. Sinhala and Tamil lines use `si-LK-ThiliniNeural` / `si-LK-SameeraNeural` and `ta-LK-SaranyaNeural` / `ta-LK-KumarNeural` by the character's gender.
+
+| Cast | Character | Gender | Voice |
+| --- | --- | --- | --- |
+| Campus crew | Nimali | F | en-IN-NeerjaNeural |
+| | Arun aiya | M | en-IN-PrabhatNeural |
+| | Rizna | F | en-IN-AashiNeural |
+| | Dr. Perera | M | en-IN-KunalNeural |
+| Startup office | Kavindu | M | en-IN-RehaanNeural |
+| | Tharshini akka | F | en-IN-NeerjaNeural |
+| | Fazil | M | en-IN-PrabhatNeural |
+| | Mr. Gunawardena | M | en-IN-ArjunNeural |
+| Home town | Sahan | M | en-IN-RehaanNeural |
+| | Mala nanda | F | en-IN-AartiNeural |
+| | Ravi mama | M | en-IN-KunalNeural |
+| | Dr. Selvarajah | M | en-IN-ArjunNeural |
+| Tea estate | Priya | F | en-IN-AashiNeural |
+| | Murugan | M | en-IN-PrabhatNeural |
+| | Dilani | F | en-IN-NeerjaNeural |
+| | Mr. Wijeratne | M | en-IN-ArjunNeural |
+| Coastal town | Nadeesha | F | en-IN-KavyaNeural |
+| | Anton | M | en-IN-RehaanNeural |
+| | Fathima | F | en-IN-AartiNeural |
+| | Captain Silva | M | en-IN-KunalNeural |
+
+Voice names change over time. Before the first voiced run, list the voices on the user's account (`python3 scripts/mahaweli_voice.py voices`) and replace any name that isn't there with the nearest voice of the same gender. A custom cast gets its own rows, chosen the same way.
+
 ## Build your own cast
 
 If the user wants their own cast, ask for, or propose from their hints:
@@ -79,6 +108,7 @@ If the user wants their own cast, ask for, or propose from their hints:
 - the setting (a sentence)
 - a name, one line of personality and one line of look for each of the four roles
 - the home settings (five or six places)
+- in voiced mode, a voice for each character (see "Default voices")
 
 Check the custom cast against the tone rules in `story-bible.md` before using it. Write it out in the same format as above and show it to the user. If they want to keep it, offer to add it to this file.
 
