@@ -1,55 +1,13 @@
 # Story bible
 
-Everything here should feel like a real Sri Lankan university and a real Sri Lankan town, without pointing at any one real person or office.
+Everything here should feel like a real Sri Lankan place, without pointing at any one real person, office or institution.
 
-## The campus
+The characters are in `casts.md`. This file holds what every cast shares: the general settings, the analogy bank, the look and the tone rules.
 
-A large, green, hill-country university by a river. It is modelled loosely on Peradeniya, but never named as any real university, and never shows a real logo, crest or building sign. Hints are fine: a long river walk, hostels on a slope, a busy canteen, a library with tall windows, hills behind (Hantana-like), a railway halt nearby, rain in the afternoon.
+## General settings
 
-## The cast
+Each cast has its own home settings. These are shared places any cast can step out to when an analogy needs it:
 
-Keep the cast small and consistent across every episode and lecture.
-
-**Nimali** (first year)
-- Curious, a little impatient, asks the question the audience is thinking.
-- From a small town; travels home by bus on long weekends.
-- Gets things wrong in useful ways. Never shown as slow; she is new.
-- Look: school-bag-style backpack, hair tied back, often holding a phone or a printed handout.
-
-**Arun aiya** (final year)
-- The senior who explains. Patient, dry sense of humour, says "see, it's like this" before an analogy.
-- Works part-time on a lab project; often in the lab or the canteen.
-- Explains with things from home and town life, not jargon first.
-- Look: checked shirt, laptop under the arm, sandals.
-
-**Rizna** (Nimali's friend, second year)
-- Practical. Spots the catch, asks "but what if…", which often sets up the twist.
-- Runs things: the batch group chat, a society event, a small online shop selling hand-made items.
-- Look: hijab in plain colours, tote bag, a notebook full of lists.
-
-**Dr. Perera** (lecturer)
-- Appears for the formal definition or the bigger picture, briefly. Warm, a bit old-school, draws on the whiteboard.
-- Never mocks a student. Asks back more than tells.
-- Look: half-sleeve shirt, glasses on a cord, whiteboard marker.
-
-Not every character appears in every episode. Two or three per episode is enough.
-
-### Names and language
-
-- Sri Lankan English throughout. Light, natural use of words such as "aiya", "akka", "machang", "ane", "aiyo", "no?" at the end of a sentence, "okay, okay". Never more than one or two per scene, never as a joke on how anyone speaks.
-- Sinhala and Tamil words are spelt in plain English letters, as people type them in chats.
-
-## Settings
-
-Campus:
-- the canteen at lunch, plates of rice and curry, a queue
-- a hostel corridor at night, a shared kettle, a power cut
-- a computer or electronics lab before a deadline
-- the library steps in the rain
-- the river walk in the evening
-- the railway halt, the campus bus stop
-
-Town and home:
 - a three-wheeler stand and a driver who knows every shortcut
 - a tea estate: pluckers, the weighing point, the factory
 - a kade (corner shop) with a notebook of credit accounts
@@ -59,8 +17,10 @@ Town and home:
 - a Poya-day dansal queue, or a temple, kovil, church or mosque event, shown only as a community setting, never for religious content
 - a town market on Saturday
 - a post office or a bank queue
+- a railway station and a train running late
+- a school sports meet
 
-Pick settings that make the concept easy to see. Use campus settings for the opening scene most of the time, and step out to town when the analogy needs it.
+If a campus appears, it is a large, green, hill-country university by a river, modelled loosely on Peradeniya but never named as any real university, and never showing a real logo, crest or building sign.
 
 ## Analogy bank
 
@@ -77,27 +37,29 @@ Starting points for engineering and computing topics. Adapt; don't force a match
 | Error detection | The conductor counting tickets against passengers |
 | Encryption, keys | The family almirah key, and who holds the spare |
 | Sensors and sampling | The tea-estate supervisor checking the leaf weight every hour, not every minute |
-| Power budgets, low-power IoT | The power cut in the hostel and the one phone that must last till morning |
+| Power budgets, low-power IoT | The power cut and the one phone that must last till morning |
 | Interrupts | The phone call that comes while you are cooking for a function |
 | Parallelism | The wedding kitchen: who chops, who cooks, and the one person everyone waits for |
 | Databases, indexing | The kade credit notebook, sorted by name or by date |
 | ML training vs rules | A new tea plucker learning by watching versus being given a rule card |
+| Wireless range, interference | The fishing boats' radios on a stormy night |
+| Forecasting, time series | The fish auction prices through the monsoon |
 
-Every analogy breaks somewhere. Note where in the script, so the lecturer can bring it up in class.
+Pick analogies that sit naturally in the chosen cast's world: the tea estate cast gets estate analogies first, the coastal cast gets harbour ones. Every analogy breaks somewhere. Note where in the script, so the lecturer can bring it up in class.
 
 ## Look
 
-- Flat illustration, clean shapes, soft shadows. Characters drawn simply but consistently.
-- Palette: tea green (#5E8C4A), river blue (#2F6F8F), laterite red (#B5543A), sand (#E8D9B5), near-black ink (#1F2326). Use the red sparingly, for warnings and the twist.
+- Flat illustration, clean shapes, soft shadows. Characters drawn simply but consistently, from the look lines in `casts.md`.
+- Palette: tea green (#5E8C4A), river blue (#2F6F8F), laterite red (#B5543A), sand (#E8D9B5), near-black ink (#1F2326). Use the red sparingly, for warnings and the twist. The coastal cast may swap tea green for sea teal (#2A8C82).
 - Captions and speech bubbles in a clear sans-serif, high contrast on sand or white.
 - The pause card uses river blue with a clear instruction: "Pause here. Comment your guess in Perusall."
 - 16:9.
 
 ## Tone rules
 
-- No ethnic, religious, regional or gender stereotypes. The cast's backgrounds are just part of who they are; no jokes about them.
+- No ethnic, religious, regional, caste, class or gender stereotypes. The characters' backgrounds are just part of who they are; no jokes about them.
 - No ragging, bullying or humiliation storylines, even as a joke.
-- No real university names, logos, crests or real staff or student names.
-- No politics, no real public figures.
+- No real university or company names, logos or crests, and no real staff, student or public figures.
+- No politics.
 - Problems are everyday and solvable. Nobody gets hurt.
-- Respect for teachers and students alike. Dr. Perera never belittles; Nimali's mistakes are reasonable ones.
+- Respect for everyone. Experts never belittle; Askers' mistakes are reasonable ones.

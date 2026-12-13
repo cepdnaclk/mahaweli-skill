@@ -6,8 +6,8 @@ Each episode runs about 3 minutes and has five beats. Timings are a guide; keep 
 | --- | --- | --- |
 | 1. Scene | 0:00-0:35 | The cast in a setting. Something goes wrong that the concept explains. Show it; don't explain it. |
 | 2. Pause | 0:35-0:50 | The problem as one clear question on screen. "Pause here. Comment your guess in Perusall." Hold at least 6 seconds. |
-| 3. Explanation | 0:50-2:05 | The concept, through the local analogy first, then the proper term and a short formal version (often Dr. Perera, or Arun aiya at a whiteboard). Return to the opening problem and show why it happened. |
-| 4. Twist | 2:05-2:45 | A second case, slightly different, usually raised by Rizna ("but what if…"). The concept from beat 3 doesn't quite cover it as stated. |
+| 3. Explanation | 0:50-2:05 | The concept, through the local analogy first, then the proper term and a short formal version (the Explainer, or the Expert for the formal part). Return to the opening problem and show why it happened. |
+| 4. Twist | 2:05-2:45 | A second case, slightly different, usually raised by the Catch-spotter ("but what if…"). The concept from beat 3 doesn't quite cover it as stated. |
 | 5. Open end | 2:45-3:00 | Leave the twist open. One line on screen: the open question for class. No answer. |
 
 ## Script layout
@@ -18,7 +18,7 @@ Use this layout for every episode.
 # <Course code> L<n> E<n>: <Concept>
 
 Setting: <where>
-Cast: <who>
+Cast: <cast name>; characters in this episode: <who>
 Length: <m:ss>
 Concept in one line: <what the student should understand by the end>
 
