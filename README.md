@@ -14,7 +14,7 @@ One lecture: a slide deck, a PDF, notes, or a mix.
 
 - **A one-page plan first.** Up to five concepts, one episode each, with the setting, the guess question, the analogy and the twist for each. Nothing else is made until you approve it.
 - **Scripts**, about three minutes per episode, in five beats: scene, pause, explanation, twist, open end. Each script has notes for the lecturer: where the analogy breaks down, the likely wrong guesses, and the slides it maps to.
-- **Videos**, made as animated films with Claude's Motion artifact type (16:9, exportable as MP4). Dialogue is on screen as speech bubbles and captions. There is no voiceover; a narration script is included for anyone who wants to record one.
+- **Videos**, made as animated films with Claude's Motion artifact type (16:9, exportable as MP4). Dialogue is on screen as speech bubbles and captions. Silent by default; optionally voiced (see below).
 - **A Perusall pack**: seed comments with timestamps for each episode (the guess question at the pause, and a "what would you do?" question at the twist), plus upload notes.
 - **A one-page class plan**: settling the open twists, going through the common wrong guesses, and a group activity with the same cast.
 - **Optional prompts** for outside AI video and voice tools, if you want a more realistic look later.
@@ -34,6 +34,20 @@ Every episode uses four story roles: the **Asker**, who runs into the problem; t
 You can also build your own cast or swap characters between casts. The full cast library is in `skills/mahaweli/references/casts.md`; settings shared by all casts, the analogy bank, the palette and the tone rules are in `story-bible.md` beside it.
 
 No real university or company names, logos or people appear, and the stories avoid stereotypes and ragging.
+
+## Voices (optional)
+
+Episodes can be silent, with dialogue in speech bubbles over a music score, or voiced. In voiced mode each character speaks with an Azure Speech voice: English (India) voices for the dialogue, the closest Azure has to Sri Lankan English, plus Sinhala and Tamil (Sri Lanka) voices for the odd local line. The voices are merged onto the MP4 exported from Motion, and a caption file is written for YouTube.
+
+You need your own Azure Speech resource; its neural voices include a monthly free allowance that covers a normal course. Set the key and region as environment variables where you run the voice script, never in a file:
+
+```bash
+export AZURE_SPEECH_KEY=...
+export AZURE_SPEECH_REGION=southeastasia
+python3 skills/mahaweli/scripts/mahaweli_voice.py voices
+```
+
+The script needs Python 3.8+ and ffmpeg, nothing else. Details are in `skills/mahaweli/references/voices.md`.
 
 ## Install
 
