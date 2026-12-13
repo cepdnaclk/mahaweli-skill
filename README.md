@@ -53,9 +53,15 @@ The script needs Python 3.8+ and ffmpeg, nothing else. Details are in `skills/ma
 
 **claude.ai**
 
+Do this in a web browser on a computer, not the mobile app.
+
 1. Download `mahaweli.zip` from the latest [release](../../releases).
-2. In Claude, go to Customize > Skills and upload it.
+2. Upload it in Claude. Where depends on which layout your account has:
+   - **Plugins in the sidebar** (newer layout): click Plugins (or go to claude.ai/plugins), then Add > Upload plugin, and choose the zip.
+   - **Customize in the sidebar** (older layout): go to claude.ai/customize/skills, click +, then Create skill > Upload a skill.
 3. Attach a lecture and ask: "Run mahaweli on this lecture."
+
+If you see neither option, turn on "Create and edit files" (called "Code execution and file creation" in the older layout) under Settings > Capabilities. On Team and Enterprise plans, an admin may need to allow skills for the organization.
 
 **Claude Code and other agents that support skills**
 
