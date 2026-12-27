@@ -1,11 +1,11 @@
 ---
 name: mahaweli
-description: Turn one lecture (slides, PDF or notes) into up to five short story videos with a Sri Lankan cast, as a K-drama style mystery series or as classic explainer episodes, with Perusall seed comments and a one-page class plan. Use for story, drama or "mahaweli" videos, or flipped-class video content.
+description: Turn one lecture (slides, PDF or notes) into up to five short story videos with a Sri Lankan cast, as a K-drama style mystery series or as classic explainer episodes, with discussion questions for Perusall, an LMS, YouTube, WhatsApp or class, and a one-page class plan. Use for story, drama or "mahaweli" videos, or flipped-class video content.
 ---
 
 # Mahaweli
 
-Mahaweli turns one lecture into a short series of story episodes that students watch in Perusall before class. A recurring Sri Lankan cast meets a problem, the concept gets them out of it, and a question is left open for the class session to settle.
+Mahaweli turns one lecture into a short series of story episodes that students watch before class, on Perusall or wherever the course shares its videos. A recurring Sri Lankan cast meets a problem, the concept gets them out of it, and a question is left open for the class session to settle.
 
 There are two formats:
 
@@ -14,7 +14,7 @@ There are two formats:
 
 The class session is where the learning closes. Each episode opens a loop that only the class discussion shuts. Never resolve the twist or cliffhanger inside the video.
 
-Read `references/casts.md` and `references/story-bible.md` before planning. The first holds the cast library; the second holds the shared settings, the analogy bank, the look and the tone rules. Read `references/drama.md` before planning a drama, or `references/episode-format.md` before writing classic scripts. Read `references/voices.md` before choosing or making voices.
+Read `references/casts.md` and `references/story-bible.md` before planning. The first holds the cast library; the second holds the shared settings, the analogy bank, the look and the tone rules. Read `references/drama.md` before planning a drama, or `references/episode-format.md` before writing classic scripts. Read `references/voices.md` before choosing or making voices, and `references/sharing.md` before writing a pause card or the discussion pack.
 
 ## Inputs
 
@@ -40,9 +40,11 @@ Also note, if the user says so: the course name, the year of study, and anything
 - **Voiced**: each character speaks, with Azure Speech voices, merged onto the MP4 that Motion exports, with a caption file. Needs the user's own Azure Speech key in the environment where the voice script runs.
 - **Silent** (default for classic): words on screen as speech bubbles and captions, over Motion's score.
 
-Ask about the format, cast and voice in one question, and only for what the user hasn't said or the course hasn't settled in an earlier run. If nobody is there to answer, use the defaults.
+**Sharing.** Ask where the videos will be shared: Perusall, an LMS, YouTube, a WhatsApp or other class group, in class, or not decided yet. Read `references/sharing.md`: the answer sets the words on the pause card, the discussion questions and the sharing notes, and nothing else.
 
-Keep the same format, cast and voice for every lecture in a course unless the user changes them.
+Ask about the format, cast, voice and sharing in one question, and only for what the user hasn't said or the course hasn't settled in an earlier run. If nobody is there to answer, use the defaults.
+
+Keep the same format, cast, voice and sharing for every lecture in a course unless the user changes them.
 
 ### Step 1: Plan, then stop
 
@@ -90,7 +92,7 @@ Make one video per episode. In a new season or course, make the first episode al
 If the Motion artifact type is available, make each episode as its own Motion film, 16:9, titled `<Course code> L<lecture no.> E<episode no.>: <concept>`, or the episode's own title for a drama. Read Motion's newest instructions, with its pages on people, voice and looking at the film. The approved plan and script settle the style, palette, length and sound, so give those answers and don't ask again.
 
 - **Drama**: stage it by `references/drama.md`.
-- **Classic**: flat illustration, the story bible's palette, about 180 seconds. Put the pause beat on screen as a clear card ("Pause here. Comment your guess in Perusall.") and hold it for at least 6 seconds. Change the framing at least every 10 seconds, and in the explanation let the concept fill at least two thirds of the frame rather than sit on a board beside the characters.
+- **Classic**: flat illustration, the story bible's palette, about 180 seconds. Put the pause beat on screen as a clear card ("Pause here.", then the platform's wording from `references/sharing.md`) and hold it for at least 6 seconds. Change the framing at least every 10 seconds, and in the explanation let the concept fill at least two thirds of the frame rather than sit on a board beside the characters.
 
 In narrated mode, record the lines first with the session's voice tool, then time each shot and action to the clips.
 
@@ -112,19 +114,19 @@ If Motion is not available, skip the videos, deliver the scripts and the outside
 
 Produce, for the whole lecture:
 
-1. **Perusall pack**: fill `templates/perusall-pack.md`. For each episode, two seed comments with timestamps taken from the script timings: for a drama, one at the clue and one at the cliffhanger; for classic, the guess question at the pause and a "what would you do?" question at the twist. Add the upload notes.
+1. **Discussion pack**: fill `templates/discussion-pack.md` for the platform chosen in Step 0. For each episode, two questions with timestamps taken from the script timings: for a drama, one at the clue and one at the cliffhanger; for classic, the guess question at the pause and a "what would you do?" question at the twist. Add that platform's sharing notes from `references/sharing.md`.
 2. **Class plan**: fill `templates/class-plan.md`. One page: the open twists or cliffhangers to settle, a slot for the common wrong guesses, and one group activity that uses the same cast and one of its settings.
 3. **Narration scripts**: already in each script; collect them in one file per lecture so a person can record them in one sitting. In voiced mode, also hand over the cue sheets. For a drama, also hand over the updated season plan, as a separate document for the lecturer only.
 4. **Outside-tool prompts** (optional, short): for each episode, one scene-by-scene prompt for an AI video tool and one voice note per character, for the user who later wants a realistic look. Keep the cast's look consistent across prompts. Do not name or imitate real people.
 
 ## Delivery
 
-Hand over the Perusall pack, the class plan and the narration scripts as one document for the lecture (a Docs artifact if available, otherwise a Markdown file). Give the Motion films' links. Remind the user, once, that the films export as MP4 from Motion, go to a public YouTube channel, and are added to Perusall by link; and that an exported film should be played once before uploading. In narrated mode, check that the voice is in the file: Motion says at Export if it won't be. If it is missing, the lecturer can record their own voice on the film's page, where that is offered, or use voiced mode. In voiced mode, upload the `.srt` from `mix` with each video.
+Hand over the discussion pack, the class plan and the narration scripts as one document for the lecture (a Docs artifact if available, otherwise a Markdown file). Give the Motion films' links. Remind the user, once, that the films export as MP4 from Motion and can be shared anywhere, with the steps for their platform; and that an exported film should be played once before sharing. In narrated mode, check that the voice is in the file: Motion says at Export if it won't be. If it is missing, the lecturer can record their own voice on the film's page, where that is offered, or use voiced mode. In voiced mode, upload the `.srt` from `mix` with each video.
 
 ## Things not to do
 
 - Do not copy any other platform's named learning-design method or its wording.
 - Do not use real university or company logos, crests or names, or real staff, student or public figures.
 - Do not put real public figures, politicians or religious figures in the story.
-- Do not resolve the twist or cliffhanger in the video, or reveal a season's answer in the film or the Perusall comments.
-- Do not add a quiz to the pre-class work. Perusall scores engagement through comments; quizzes, if any, belong in the LMS and are out of scope.
+- Do not resolve the twist or cliffhanger in the video, or reveal a season's answer in the film or the discussion questions.
+- Do not add a quiz to the pre-class work. The questions are there to start an argument, not to be marked; quizzes, if any, belong in the LMS and are out of scope.
