@@ -74,30 +74,30 @@ Home settings: the harbour at dawn, the fish auction, the ice plant, the boatyar
 
 ## Default voices (voiced mode only)
 
-Azure Speech voices for each character, used when the user picks voiced episodes (see `voices.md`). Azure has no Sri Lankan English voice, so these are English (India) voices, the closest available. Within a cast, every character has a different voice. Sinhala and Tamil lines use `si-LK-ThiliniNeural` / `si-LK-SameeraNeural` and `ta-LK-SaranyaNeural` / `ta-LK-KumarNeural` by the character's gender.
+Azure Speech voices for each character, used when the user picks voiced episodes (see `voices.md`). Azure has no Sri Lankan English voice. The defaults are standard American English voices, which sound close to neutral; the English (India) voices were tried and judged too strongly accented. The newer "Multilingual" voices (Ava, Emma, Andrew, Brian) sound the most natural. Keep a cast in one accent. British voices (en-GB-SoniaNeural, en-GB-RyanNeural, en-GB-ThomasNeural) are an alternative, but check that a second British female voice exists on the account first. Within a cast, every character has a different voice. Sinhala and Tamil lines use `si-LK-ThiliniNeural` / `si-LK-SameeraNeural` and `ta-LK-SaranyaNeural` / `ta-LK-KumarNeural` by the character's gender.
 
 | Cast | Character | Gender | Voice |
 | --- | --- | --- | --- |
-| Campus crew | Nimali | F | en-IN-NeerjaNeural |
-| | Arun aiya | M | en-IN-PrabhatNeural |
-| | Rizna | F | en-IN-AashiNeural |
-| | Dr. Perera | M | en-IN-KunalNeural |
-| Startup office | Kavindu | M | en-IN-RehaanNeural |
-| | Tharshini akka | F | en-IN-NeerjaNeural |
-| | Fazil | M | en-IN-PrabhatNeural |
-| | Mr. Gunawardena | M | en-IN-ArjunNeural |
-| Home town | Sahan | M | en-IN-RehaanNeural |
-| | Mala nanda | F | en-IN-AartiNeural |
-| | Ravi mama | M | en-IN-KunalNeural |
-| | Dr. Selvarajah | M | en-IN-ArjunNeural |
-| Tea estate | Priya | F | en-IN-AashiNeural |
-| | Murugan | M | en-IN-PrabhatNeural |
-| | Dilani | F | en-IN-NeerjaNeural |
-| | Mr. Wijeratne | M | en-IN-ArjunNeural |
-| Coastal town | Nadeesha | F | en-IN-KavyaNeural |
-| | Anton | M | en-IN-RehaanNeural |
-| | Fathima | F | en-IN-AartiNeural |
-| | Captain Silva | M | en-IN-KunalNeural |
+| Campus crew | Nimali | F | en-US-AvaMultilingualNeural |
+| | Arun aiya | M | en-US-AndrewMultilingualNeural |
+| | Rizna | F | en-US-EmmaMultilingualNeural |
+| | Dr. Perera | M | en-US-GuyNeural |
+| Startup office | Kavindu | M | en-US-BrianMultilingualNeural |
+| | Tharshini akka | F | en-US-AvaMultilingualNeural |
+| | Fazil | M | en-US-AndrewMultilingualNeural |
+| | Mr. Gunawardena | M | en-US-GuyNeural |
+| Home town | Sahan | M | en-US-BrianMultilingualNeural |
+| | Mala nanda | F | en-US-EmmaMultilingualNeural |
+| | Ravi mama | M | en-US-AndrewMultilingualNeural |
+| | Dr. Selvarajah | M | en-US-GuyNeural |
+| Tea estate | Priya | F | en-US-AvaMultilingualNeural |
+| | Murugan | M | en-US-AndrewMultilingualNeural |
+| | Dilani | F | en-US-EmmaMultilingualNeural |
+| | Mr. Wijeratne | M | en-US-GuyNeural |
+| Coastal town | Nadeesha | F | en-US-EmmaMultilingualNeural |
+| | Anton | M | en-US-BrianMultilingualNeural |
+| | Fathima | F | en-US-JennyNeural |
+| | Captain Silva | M | en-US-GuyNeural |
 
 Voice names change over time. Before the first voiced run, list the voices on the user's account (`python3 scripts/mahaweli_voice.py voices`) and replace any name that isn't there with the nearest voice of the same gender. A custom cast gets its own rows, chosen the same way.
 

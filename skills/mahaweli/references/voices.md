@@ -1,8 +1,19 @@
-# Voiced mode
+# Voices
 
-Read this only when the user chose voiced episodes. Silent mode doesn't need it.
+## Narrated mode: Motion's own voice
 
-Voiced mode adds spoken dialogue to each episode with Azure Speech. Motion can't carry a voice track, so the voices are made separately and merged onto the MP4 that Motion exports. The script that does it is `scripts/mahaweli_voice.py`. It needs Python 3.8+ and ffmpeg, and nothing else.
+Where the session has a tool that records a voice for a Motion film, Motion can narrate the film, with captions. Follow Motion's own page on recording. What to plan for:
+
+- English only, in one of Claude's synthetic voices, and one voice for the whole film. No separate voice per character.
+- Suits a drama told by its lead, or a film with a narrator.
+- An exported file may not include the voice, and only the owner and their organization hear it from the film's link. Export one film and play it before making a set for YouTube and Perusall.
+- The lecturer can also record their own voice on the film's page, where the microphone is offered.
+
+## Voiced mode: Azure Speech
+
+Use this for a different voice per character, for Sinhala or Tamil lines, or when an export must carry the voice. The rest of this file is about this mode.
+
+The voices are made separately and merged onto the MP4 that Motion exports, from a film with no voice of its own. The script that does it is `scripts/mahaweli_voice.py`. It needs Python 3.8+ and ffmpeg, and nothing else.
 
 ## Setup (once, by the user)
 
@@ -21,7 +32,7 @@ To check the voices in the cast's voice map exist, run:
 python3 scripts/mahaweli_voice.py voices
 ```
 
-It lists the English (India), Sinhala and Tamil (Sri Lanka) voices on the user's Azure account.
+It lists the US and UK English, Sinhala and Tamil (Sri Lanka) voices on the user's Azure account (add `--locales` to change the list).
 
 ## How voiced mode changes the workflow
 
@@ -35,8 +46,8 @@ It lists the English (India), Sinhala and Tamil (Sri Lanka) voices on the user's
   "rate": "-5%",
   "gap": 0.4,
   "voices": {
-    "Nimali":    {"voice": "en-IN-NeerjaNeural",  "gender": "F"},
-    "Arun aiya": {"voice": "en-IN-PrabhatNeural", "gender": "M"}
+    "Nimali":    {"voice": "en-US-AvaMultilingualNeural",    "gender": "F"},
+    "Arun aiya": {"voice": "en-US-AndrewMultilingualNeural", "gender": "M"}
   },
   "cues": [
     {"id": "b1-1", "scene": "scene", "who": "Nimali", "text": "Aiyo, my sensor readings vanished again."},
@@ -78,6 +89,6 @@ To test timing and mixing without a key, add `--dry-run` to `render`: it makes p
 
 ## Notes
 
-- Azure has no Sri Lankan English voice. The voice maps use English (India) voices, the closest available; the user can swap any of them after listening.
+- Azure has no Sri Lankan English voice. The voice maps use standard American English voices, which sound close to neutral; the user can swap any of them after listening. To help the user choose, render a short sample per candidate voice (one cue sheet each, so a missing voice fails on its own) and play them back together.
 - If a voice name in the map doesn't exist on the user's account, Azure returns an error naming it. Run `voices`, pick the nearest match, and update the map.
 - Later, a different service (for example cloned voices) only needs a different `render`; the cue sheet, timing and mixing stay the same.

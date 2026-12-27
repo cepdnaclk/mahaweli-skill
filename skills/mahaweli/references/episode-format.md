@@ -1,4 +1,6 @@
-# Episode format
+# Classic episode format
+
+For the classic format. Drama episodes follow `drama.md`.
 
 Each episode runs about 3 minutes and has five beats. Timings are a guide; keep the pause and the open end where they are, since the Perusall seed comments hang on them.
 
