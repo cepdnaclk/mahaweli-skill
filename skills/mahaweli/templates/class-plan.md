@@ -14,7 +14,7 @@ From the Perusall pause comments, take the two or three most common wrong guesse
 | --- | --- | --- | --- |
 | <n> | <...> | <...> | <...> |
 
-## 3. Settling the twists (15-20 min)
+## 3. Settling the twists or cliffhangers (15-20 min)
 
 | Episode | Open question | Points to draw out | Where the analogy breaks |
 | --- | --- | --- | --- |
