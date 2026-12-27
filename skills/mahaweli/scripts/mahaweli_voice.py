@@ -3,7 +3,7 @@
 
 Three commands:
 
-  voices   List the Azure voices for English (India), Sinhala and Tamil
+  voices   List the Azure voices for English (US, UK), Sinhala and Tamil
            (Sri Lanka), so the cast's voice map can be checked.
   render   Turn a cue sheet (cues.json) into one WAV clip per speech bubble,
            and write timing.json with each clip's start time and length.
@@ -229,7 +229,7 @@ def main():
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
     v = sub.add_parser("voices", help="list Azure voices")
-    v.add_argument("--locales", default="en-IN,si-LK,ta-LK")
+    v.add_argument("--locales", default="en-US,en-GB,si-LK,ta-LK")
     r = sub.add_parser("render", help="cue sheet -> clips + timing.json")
     r.add_argument("cues")
     r.add_argument("--out", default="voice")
