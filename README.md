@@ -2,9 +2,21 @@
 
 A Claude skill that turns one lecture into a short series of story episodes for flipped classes run on [Perusall](https://perusall.com).
 
-Students watch the episodes before class. Each one follows a small, recurring Sri Lankan cast, picked from a library of casts, as they run into a problem, stop to let students comment their guess in Perusall, work through the concept with a local analogy, and then hit a twist that is deliberately left open. The class session picks up from there.
+Students watch the episodes before class. Each one follows a small, recurring Sri Lankan cast, picked from a library of casts, as they run into a problem that the lecture's concept gets them out of. It ends on a question that is deliberately left open. The class session picks up from there.
 
 The name comes from the Mahaweli, the river that runs past the University of Peradeniya.
+
+## Two formats
+
+| | Drama (default) | Classic |
+| --- | --- | --- |
+| What it is | A mystery series. One lecture is a season | Separate story episodes in five beats |
+| Length | 75 to 100 seconds an episode | About 3 minutes an episode |
+| Who speaks | The lead tells the story | The characters talk to each other |
+| How it ends | A cliffhanger, which is the class question | An open twist |
+| Voice | Narrated in Motion by default | Silent by default |
+
+In a drama, each clue is a hint about the concept, and students need the concept to work out what happens next. The rules are in `skills/mahaweli/references/drama.md`.
 
 ## What you give it
 
@@ -12,12 +24,21 @@ One lecture: a slide deck, a PDF, notes, or a mix.
 
 ## What you get back
 
-- **A one-page plan first.** Up to five concepts, one episode each, with the setting, the guess question, the analogy and the twist for each. Nothing else is made until you approve it.
-- **Scripts**, about three minutes per episode, in five beats: scene, pause, explanation, twist, open end. Each script has notes for the lecturer: where the analogy breaks down, the likely wrong guesses, and the slides it maps to.
-- **Videos**, made as animated films with Claude's Motion artifact type (16:9, exportable as MP4). Dialogue is on screen as speech bubbles and captions. Silent by default; optionally voiced (see below).
-- **A Perusall pack**: seed comments with timestamps for each episode (the guess question at the pause, and a "what would you do?" question at the twist), plus upload notes.
-- **A one-page class plan**: settling the open twists, going through the common wrong guesses, and a group activity with the same cast.
+- **A one-page plan first.** Up to five concepts, one episode each. For a drama this is a season plan, with the mystery, its answer, the clues and a cliffhanger for each episode. For classic, it has the setting, the guess question, the analogy and the twist. Nothing else is made until you approve it.
+- **Scripts**, one per episode, with notes for the lecturer: what was simplified, the likely wrong answers, and the slides it maps to.
+- **Videos**, made as animated films with Claude's Motion artifact type (16:9, exportable as MP4). They can be narrated, voiced or silent (see below).
+- **A Perusall pack**: seed comments with timestamps for each episode (one at the clue or the pause, and one at the cliffhanger or twist), plus upload notes.
+- **A one-page class plan**: settling the open questions, going through the common wrong guesses, and a group activity with the same cast.
 - **Optional prompts** for outside AI video and voice tools, if you want a more realistic look later.
+
+## How to use it
+
+1. Attach a lecture and say "Run mahaweli on this lecture." You get a drama series. For the three-minute format, add "use the classic format".
+2. Pick a cast and a voice, or accept what it suggests.
+3. Read the season plan and change what you like. For a drama, this page holds the answer to the mystery, so don't share it with students.
+4. Approve the scripts, then the first episode. The rest are made after that.
+5. Export each film, play it once to check the voice, and put it into Perusall with the seed comments.
+6. Use the class plan to settle the cliffhangers in class.
 
 ## The casts
 
@@ -35,11 +56,13 @@ You can also build your own cast or swap characters between casts. The full cast
 
 No real university or company names, logos or people appear, and the stories avoid stereotypes and ragging.
 
-## Voices (optional)
+## Voices
 
-Episodes can be silent, with dialogue in speech bubbles over a music score, or voiced. In voiced mode each character speaks with an Azure Speech voice: English (India) voices for the dialogue, the closest Azure has to Sri Lankan English, plus Sinhala and Tamil (Sri Lanka) voices for the odd local line. The voices are merged onto the MP4 exported from Motion, and a caption file is written for YouTube.
+- **Narrated**: Motion records one synthetic English voice for the whole film, with captions, where your Claude session offers it. Nothing to set up. An exported file may not include the voice, so export one film and play it before you make a full set.
+- **Voiced**: each character speaks with an Azure Speech voice, with Sinhala and Tamil (Sri Lanka) voices for the odd local line. Azure has no Sri Lankan English voice, so the defaults are US English voices that sound close to neutral. The voices are merged onto the MP4 exported from Motion, and a caption file is written for YouTube.
+- **Silent**: words on screen, over a music score.
 
-You need your own Azure Speech resource; its neural voices include a monthly free allowance that covers a normal course. Set the key and region as environment variables where you run the voice script, never in a file:
+For voiced mode: you need your own Azure Speech resource; its neural voices include a monthly free allowance that covers a normal course. Set the key and region as environment variables where you run the voice script, never in a file:
 
 ```bash
 export AZURE_SPEECH_KEY=...
@@ -61,6 +84,8 @@ Do this in a web browser on a computer, not the mobile app.
    - **Customize in the sidebar** (older layout): go to claude.ai/customize/skills, click +, then Create skill > Upload a skill.
 3. Attach a lecture and ask: "Run mahaweli on this lecture."
 
+If you already have an older version, upload the new zip in the same place. It replaces the old one.
+
 If you see neither option, turn on "Create and edit files" (called "Code execution and file creation" in the older layout) under Settings > Capabilities. On Team and Enterprise plans, an admin may need to allow skills for the organization.
 
 **Claude Code and other agents that support skills**
@@ -73,11 +98,11 @@ Or copy `skills/mahaweli/` into `~/.claude/skills/`.
 
 ## Putting the videos into Perusall
 
-Export each film as MP4, upload it to a YouTube channel as public (Perusall can't import private videos), and add it in Perusall under Library > Add content > Video. Paste the seed comments at the timestamps given in the Perusall pack.
+Export each film as MP4, upload it to a YouTube channel as public (Perusall can't import private videos), and add it in Perusall under Library > Add content > Video. Play each exported file once before uploading, to check that the voice is in it. Paste the seed comments at the timestamps given in the Perusall pack.
 
 ## Status
 
-Early. It's being tested on an undergraduate computer engineering course at the University of Peradeniya. Feedback and pull requests are welcome, especially new settings and analogies for other disciplines.
+Early. Motion's characters are faceless, so the drama format shows feeling through posture, light and sound. It's being tested on an undergraduate computer engineering course at the University of Peradeniya. Feedback and pull requests are welcome, especially new settings and analogies for other disciplines.
 
 ## Licence
 
