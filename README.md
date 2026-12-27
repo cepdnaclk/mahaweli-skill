@@ -1,10 +1,21 @@
 # mahaweli
 
-A Claude skill that turns one lecture into a short series of story episodes for flipped classes run on [Perusall](https://perusall.com).
+A Claude skill that turns one lecture into a short series of story episodes for flipped classes. Share the videos on [Perusall](https://perusall.com), your LMS, YouTube, a WhatsApp group, or play them in class.
 
 Students watch the episodes before class. Each one follows a small, recurring Sri Lankan cast, picked from a library of casts, as they run into a problem that the lecture's concept gets them out of. It ends on a question that is deliberately left open. The class session picks up from there.
 
-The name comes from the Mahaweli, the river that runs past the University of Peradeniya.
+The name comes from the Mahaweli, Sri Lanka's longest river, which runs past the University of Peradeniya. Small streams join to make the river. In the same way, short episodes add up to a lesson, lessons to a course, and courses to a degree.
+
+## Watch the samples
+
+Three short episodes, made with this skill, that explain the skill itself to a 10-year-old. Click a picture to watch it on YouTube.
+
+| Episode 1 (1:23) | Episode 2 (1:10) | Episode 3 (1:12) |
+| --- | --- | --- |
+| [![Episode 1: The Lesson That Put Sahan to Sleep](samples/episode-1.jpg)](https://youtu.be/aspo4QggVuM) | [![Episode 2: Guesses on the Screen](samples/episode-2.jpg)](https://youtu.be/9eXOn8fudkg) | [![Episode 3: Streams to a River](samples/episode-3.jpg)](https://youtu.be/6JELiuFkQd8) |
+| **The Lesson That Put Sahan to Sleep.** A long lesson becomes short story episodes. | **Guesses on the Screen.** The class guesses at home, then works it out together. | **Streams to a River.** Episodes add up to a lesson, a course and a degree. |
+
+They use the drama format, the Home town cast and narrated mode. A series made from a real lecture carries its concepts and one mystery through all its episodes.
 
 ## Two formats
 
@@ -27,17 +38,17 @@ One lecture: a slide deck, a PDF, notes, or a mix.
 - **A one-page plan first.** Up to five concepts, one episode each. For a drama this is a season plan, with the mystery, its answer, the clues and a cliffhanger for each episode. For classic, it has the setting, the guess question, the analogy and the twist. Nothing else is made until you approve it.
 - **Scripts**, one per episode, with notes for the lecturer: what was simplified, the likely wrong answers, and the slides it maps to.
 - **Videos**, made as animated films with Claude's Motion artifact type (16:9, exportable as MP4). They can be narrated, voiced or silent (see below).
-- **A Perusall pack**: seed comments with timestamps for each episode (one at the clue or the pause, and one at the cliffhanger or twist), plus upload notes.
+- **A discussion pack**: two questions with timestamps for each episode (one at the clue or the pause, and one at the cliffhanger or twist), plus sharing notes for the platform you use.
 - **A one-page class plan**: settling the open questions, going through the common wrong guesses, and a group activity with the same cast.
 - **Optional prompts** for outside AI video and voice tools, if you want a more realistic look later.
 
 ## How to use it
 
 1. Attach a lecture and say "Run mahaweli on this lecture." You get a drama series. For the three-minute format, add "use the classic format".
-2. Pick a cast and a voice, or accept what it suggests.
+2. Pick a cast and a voice, and say where you will share the videos, or accept what it suggests.
 3. Read the season plan and change what you like. For a drama, this page holds the answer to the mystery, so don't share it with students.
 4. Approve the scripts, then the first episode. The rest are made after that.
-5. Export each film, play it once to check the voice, and put it into Perusall with the seed comments.
+5. Export each film, play it once to check the voice, and share it with the discussion questions.
 6. Use the class plan to settle the cliffhangers in class.
 
 ## The casts
@@ -96,9 +107,17 @@ npx skills add cepdnaclk/mahaweli-skill
 
 Or copy `skills/mahaweli/` into `~/.claude/skills/`.
 
-## Putting the videos into Perusall
+## Sharing the videos
 
-Export each film as MP4, upload it to a YouTube channel as public (Perusall can't import private videos), and add it in Perusall under Library > Add content > Video. Play each exported file once before uploading, to check that the voice is in it. Paste the seed comments at the timestamps given in the Perusall pack.
+Export each film as MP4 and play it once to check that the voice is in it. After that it is an ordinary video file, and you can share it anywhere. The skill asks once per course and writes the pause card, the questions and the steps to match:
+
+- **Perusall**: upload the video to YouTube as public (Perusall can't import private videos), add it under Library > Add content > Video, and paste the questions at their timestamps.
+- **An LMS** such as Moodle, Canvas or Google Classroom: upload the file or link to it, with one forum thread or question per episode.
+- **YouTube**: students answer in the comments, under a pinned question.
+- **WhatsApp or another class group**: send the file, and students reply to it.
+- **In class**: play it, stop at the clue, and take guesses.
+
+The details are in `skills/mahaweli/references/sharing.md`.
 
 ## Status
 
