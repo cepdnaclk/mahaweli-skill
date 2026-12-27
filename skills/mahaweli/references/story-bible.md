@@ -54,7 +54,7 @@ This is the classic format's look. A drama keeps the palette's names for right a
 - Flat illustration, clean shapes, soft shadows. Characters drawn simply but consistently, from the look lines in `casts.md`.
 - Palette: tea green (#5E8C4A), river blue (#2F6F8F), laterite red (#B5543A), sand (#E8D9B5), near-black ink (#1F2326). Use the red sparingly, for warnings and the twist. The coastal cast may swap tea green for sea teal (#2A8C82).
 - Captions and speech bubbles in a clear sans-serif, high contrast on sand or white.
-- The pause card uses river blue with a clear instruction: "Pause here. Comment your guess in Perusall."
+- The pause card uses river blue with a clear instruction: "Pause here.", then the card wording for the course's platform (`sharing.md`)
 - 16:9.
 
 ## Tone rules

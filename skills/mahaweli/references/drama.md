@@ -31,7 +31,7 @@ If the season already exists, read its plan and earlier episodes first. Names, l
 - The clue is a real hint about the concept, not the full answer.
 - The concept gets at least a third of the episode: what is wrong, the fix moving, and why it is safe.
 - The cliffhanger question can be solved from the lecture and is never answered in the video.
-- The guess comes at the clue. There is no pause card; the Perusall seed comment does that job.
+- The guess comes at the clue. There is no pause card; the first question in the discussion pack does that job.
 
 ## Story rules
 

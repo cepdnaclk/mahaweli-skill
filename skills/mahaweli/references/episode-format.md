@@ -2,12 +2,12 @@
 
 For the classic format. Drama episodes follow `drama.md`.
 
-Each episode runs about 3 minutes and has five beats. Timings are a guide; keep the pause and the open end where they are, since the Perusall seed comments hang on them.
+Each episode runs about 3 minutes and has five beats. Timings are a guide; keep the pause and the open end where they are, since the discussion questions hang on them.
 
 | Beat | Time | What happens |
 | --- | --- | --- |
 | 1. Scene | 0:00-0:35 | The cast in a setting. Something goes wrong that the concept explains. Show it; don't explain it. |
-| 2. Pause | 0:35-0:50 | The problem as one clear question on screen. "Pause here. Comment your guess in Perusall." Hold at least 6 seconds. |
+| 2. Pause | 0:35-0:50 | The problem as one clear question on screen. "Pause here.", then the card wording for the course's platform (`sharing.md`). Hold at least 6 seconds. |
 | 3. Explanation | 0:50-2:05 | The concept, through the local analogy first, then the proper term and a short formal version (the Explainer, or the Expert for the formal part). Return to the opening problem and show why it happened. |
 | 4. Twist | 2:05-2:45 | A second case, slightly different, usually raised by the Catch-spotter ("but what if…"). The concept from beat 3 doesn't quite cover it as stated. |
 | 5. Open end | 2:45-3:00 | Leave the twist open. One line on screen: the open question for class. No answer. |
@@ -32,7 +32,7 @@ On screen: <any caption or label>
 
 ## Beat 2: Pause (0:35-0:50)
 On screen: <the guess question>
-On screen: Pause here. Comment your guess in Perusall.
+On screen: Pause here. <card wording from sharing.md>
 
 ## Beat 3: Explanation (0:50-2:05)
 Scene: <...>

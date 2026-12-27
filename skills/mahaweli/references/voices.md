@@ -6,7 +6,7 @@ Where the session has a tool that records a voice for a Motion film, Motion can 
 
 - English only, in one of Claude's synthetic voices, and one voice for the whole film. No separate voice per character.
 - Suits a drama told by its lead, or a film with a narrator.
-- An exported file may not include the voice, and only the owner and their organization hear it from the film's link. Export one film and play it before making a set for YouTube and Perusall.
+- An exported file may not include the voice, and only the owner and their organization hear it from the film's link. Export one film and play it before making a full set.
 - The lecturer can also record their own voice on the film's page, where the microphone is offered.
 
 ## Voiced mode: Azure Speech
@@ -84,7 +84,7 @@ To test timing and mixing without a key, add `--dry-run` to `render`: it makes p
 ## Outputs per episode
 
 - `E1-voiced.mp4`: the film with voices and score
-- `E1-voiced.srt`: captions, one per line, with the speaker's name. Upload it to YouTube with the video, since Perusall shows only captions the video's owner uploaded.
+- `E1-voiced.srt`: captions, one per line, with the speaker's name. Upload it with the video where the platform takes captions (YouTube does; Perusall shows only captions the video's owner uploaded).
 - `E1-voiced-speech.wav`: the voices alone, for anyone who wants to remix
 
 ## Notes
