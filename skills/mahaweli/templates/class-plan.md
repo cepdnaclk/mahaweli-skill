@@ -1,6 +1,6 @@
 # Class plan: <Course code> Lecture <n>: <Lecture title>
 
-Session length: <minutes>. Students have watched <n> episodes in Perusall and commented.
+Session length: <minutes>. Students have watched <n> episodes and answered <where: Perusall, forum, class group, or not yet>.
 
 ## 1. Opening (5 min)
 
@@ -8,7 +8,7 @@ Show the opening frame of Episode 1. Ask two or three students what they guessed
 
 ## 2. Common wrong guesses (10-15 min)
 
-From the Perusall pause comments, take the two or three most common wrong guesses.
+From the answers students gave online (or a quick show of hands, if the episodes were played in class), take the two or three most common wrong guesses.
 
 | Episode | Wrong guess | Why it is tempting | What fixes it |
 | --- | --- | --- | --- |
